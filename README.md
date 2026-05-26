@@ -5,11 +5,11 @@ Overview
 Analyzed customer churn, retention, revenue trends, and unit economics for a SaaS company using SQL, Excel, and Tableau. Built interactive dashboards to identify churn drivers, high-risk customer segments, and customer profitability.
 
 # Dashboards
-Churn Analysis
-Churn Drivers Analysis
-Revenue & Retention
-Unit Economics
-Risk Indicators
+>>Churn Analysis
+>>Churn Drivers Analysis
+>>Revenue & Retention
+>>Unit Economics
+>>Risk Indicators
 # Key Findings
 Monthly subscribers had higher churn rates than annual subscribers
 Starter plan customers showed the highest churn
