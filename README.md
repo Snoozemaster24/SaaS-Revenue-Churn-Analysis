@@ -1,7 +1,7 @@
 # CloudTask Pro SaaS Churn Analysis
 
 ## Overview
-Analyzed customer churn, retention, revenue trends, and unit economics for a SaaS company using SQL, Excel, and Tableau. Built interactive dashboards to identify churn drivers, high-risk customer segments, and customer profitability.
+In this project I analyzed customer churn, retention, revenue trends, and unit economics for a SaaS company using SQL, Excel, and Tableau and the proceeded to build an interactive dashboards to identify churn drivers, high-risk customer segments, and customer profitability.
 
 ## Dashboards
 - Churn Analysis  
